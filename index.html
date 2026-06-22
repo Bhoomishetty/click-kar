@@ -16,14 +16,16 @@ box-sizing:border-box;
 }
 
 body{
-height:100vh;
-overflow:hidden;
+min-height:100vh;
+overflow-y:auto;
+overflow-x:hidden;
 background:#050505;
 font-family:'Poppins',sans-serif;
 display:flex;
 justify-content:center;
 align-items:center;
 color:white;
+padding:20px;
 }
 
 .stars{
@@ -202,6 +204,39 @@ to{
 transform:translateY(-100px);
 opacity:1;
 }
+}
+
+
+@media (max-width:768px){
+
+h1{
+font-size:2rem;
+}
+
+.card{
+width:95%;
+padding:25px;
+}
+
+.message{
+font-size:1rem;
+line-height:1.6;
+min-height:auto;
+}
+
+.cake{
+font-size:70px;
+}
+
+button{
+width:100%;
+max-width:250px;
+}
+
+.footer{
+font-size:16px;
+}
+
 }
 
 </style>
